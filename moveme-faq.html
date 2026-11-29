@@ -2,10 +2,11 @@
 <div class="mv-faq" dir="rtl">
 <style>
   .mv-faq{
-    /* ↓↓ צבעי MOVME – להחליף בקודי ה-HEX של המותג ↓↓ */
-    --mv-primary:#1B3A8C;   /* צבע ראשי: כותרת, מספרים, כפתור */
-    --mv-dark:#1B2733;      /* רקע בלוק ה"לא מצאתם תשובה" */
-    --mv-badge:#14296B;     /* רקע התגית בכותרת */
+    /* צבעי MOVME (נדגמו מהלוגו) */
+    --mv-primary:#167983;   /* טורקיז MOVME: כותרת ומספרים */
+    --mv-accent:#F59120;    /* כתום MOVME: כפתור */
+    --mv-dark:#12272B;      /* רקע בלוק ה"לא מצאתם תשובה" */
+    --mv-badge:#0E5760;     /* רקע התגית בכותרת */
     --mv-text:#1F2433;
     --mv-muted:#4A5160;
     --mv-border:#E6E9EF;
@@ -31,14 +32,14 @@
   .mv-faq .mv-body p:last-child{margin-bottom:0}
   .mv-faq .mv-body ul{margin:8px 0 0;padding:0;list-style:none}
   .mv-faq .mv-body li{position:relative;padding-right:16px;margin-bottom:6px;font-size:15px;color:var(--mv-muted)}
-  .mv-faq .mv-body li::before{content:"";position:absolute;right:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--mv-primary)}
+  .mv-faq .mv-body li::before{content:"";position:absolute;right:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--mv-accent)}
   .mv-faq .mv-body a{color:var(--mv-primary);font-weight:600}
 
   /* בלוק סיום */
   .mv-faq .mv-cta{margin-top:30px;text-align:center;background:var(--mv-dark);color:#fff;border-radius:24px;padding:34px 20px 38px}
   .mv-faq .mv-cta h2{margin:0 0 8px;font-size:28px;font-weight:800;color:#fff}
   .mv-faq .mv-cta p{margin:0 0 20px;font-size:15px;opacity:.9}
-  .mv-faq .mv-cta a{display:inline-block;background:var(--mv-primary);color:#fff;text-decoration:none;font-weight:700;
+  .mv-faq .mv-cta a{display:inline-block;background:var(--mv-accent);color:#fff;text-decoration:none;font-weight:700;
     padding:12px 34px;border-radius:50px;transition:.2s}
   .mv-faq .mv-cta a:hover{opacity:.85}
 
