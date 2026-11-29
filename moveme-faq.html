@@ -1,147 +1,139 @@
 <!-- ===== MOVME – דף שאלות ותשובות (הדביקי בעורך HTML של הדף בקונימבו) ===== -->
 <div class="mv-faq" dir="rtl">
 <style>
-  .mv-faq{
-    /* צבעי MOVME (נדגמו מהלוגו) */
-    --mv-primary:#167983;   /* טורקיז MOVME: כותרת ומספרים */
-    --mv-accent:#F59120;    /* כתום MOVME: כפתור */
-    --mv-dark:#12272B;      /* רקע בלוק ה"לא מצאתם תשובה" */
-    --mv-badge:#0E5760;     /* רקע התגית בכותרת */
-    --mv-text:#1F2433;
-    --mv-muted:#4A5160;
-    --mv-border:#E6E9EF;
-    max-width:990px;margin:0 auto;padding:20px 16px 50px;
-    font-family:'Heebo','Assistant',Arial,sans-serif;color:var(--mv-text);line-height:1.7;
-  }
-  .mv-faq *{box-sizing:border-box}
+  @import url("https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap");
+  .mv-faq{/* צבעי MOVME (נדגמו מהלוגו) */
+    --mv-primary:#167983;/* טורקיז MOVME: כותרת ומספרים */
+    --mv-accent:#F59120;/* כתום MOVME: כפתור */
+    --mv-dark:#12272B;/* רקע בלוק ה"לא מצאתם תשובה" */
+    --mv-badge:#0E5760;/* רקע התגית בכותרת */
+    --mv-text:#1F2433;--mv-muted:#4A5160;--mv-border:#E6E9EF;max-width:990px !important;margin:0 auto !important;padding:20px 16px 50px !important;font-family:'Heebo','Assistant',Arial,sans-serif !important;color:var(--mv-text) !important;line-height:1.7 !important}
+  .mv-faq *{box-sizing:border-box !important;font-family:inherit !important}
 
   /* כותרת עליונה */
-  .mv-faq .mv-hero{background:var(--mv-primary);color:#fff;text-align:center;border-radius:24px;padding:34px 20px 38px;margin-bottom:26px}
-  .mv-faq .mv-badge{display:inline-block;background:var(--mv-badge);color:#fff;font-size:13px;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:14px}
-  .mv-faq .mv-hero h1{margin:0 0 8px;font-size:38px;font-weight:800;color:#fff;line-height:1.2}
-  .mv-faq .mv-hero p{margin:0;font-size:15px;opacity:.92}
+  .mv-faq .mv-hero{background:var(--mv-primary) !important;color:#fff !important;text-align:center !important;border-radius:24px !important;padding:34px 20px 38px !important;margin-bottom:26px !important}
+  .mv-faq .mv-badge{display:inline-block !important;background:var(--mv-badge) !important;color:#fff !important;font-size:13px !important;font-weight:700 !important;padding:6px 18px !important;border-radius:50px !important;margin-bottom:14px !important}
+  .mv-faq .mv-h1{margin:0 0 8px !important;font-size:38px !important;font-weight:800 !important;color:#fff !important;line-height:1.2 !important}
+  .mv-faq .mv-hp{margin:0 !important;font-size:15px !important;opacity:.92 !important}
 
   /* כרטיס שאלה */
-  .mv-faq .mv-item{display:flex;flex-direction:row;background:#fff;border:1px solid var(--mv-border);border-radius:18px;
-    margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03)}
-  .mv-faq .mv-num{flex:0 0 54px;display:flex;align-items:flex-start;justify-content:center;padding-top:26px;
-    background:var(--mv-primary);color:#fff;font-size:20px;font-weight:800}
-  .mv-faq .mv-body{flex:1;padding:20px 22px}
-  .mv-faq .mv-body h3{margin:0 0 6px;font-size:18px;font-weight:700;color:var(--mv-text)}
-  .mv-faq .mv-body p{margin:0 0 6px;font-size:15px;color:var(--mv-muted)}
-  .mv-faq .mv-body p:last-child{margin-bottom:0}
-  .mv-faq .mv-body ul{margin:8px 0 0;padding:0;list-style:none}
-  .mv-faq .mv-body li{position:relative;padding-right:16px;margin-bottom:6px;font-size:15px;color:var(--mv-muted)}
-  .mv-faq .mv-body li::before{content:"";position:absolute;right:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--mv-accent)}
-  .mv-faq .mv-body a{color:var(--mv-primary);font-weight:600}
+  .mv-faq .mv-item{display:flex !important;flex-direction:row !important;background:#fff !important;border:1px solid var(--mv-border) !important;border-radius:18px !important;margin-bottom:14px !important;overflow:hidden !important;box-shadow:0 1px 4px rgba(0,0,0,.03) !important}
+  .mv-faq .mv-num{flex:0 0 54px !important;display:flex !important;align-items:flex-start !important;justify-content:center !important;padding-top:26px !important;background:var(--mv-primary) !important;color:#fff !important;font-size:20px !important;font-weight:800 !important}
+  .mv-faq .mv-body{flex:1 !important;padding:20px 22px !important}
+  .mv-faq .mv-h3{margin:0 0 6px !important;font-size:18px !important;font-weight:700 !important;color:var(--mv-text) !important}
+  .mv-faq .mv-p{margin:0 0 6px !important;font-size:15px !important;color:var(--mv-muted) !important}
+  .mv-faq .mv-p:last-child{margin-bottom:0 !important}
+  .mv-faq .mv-ul{margin:8px 0 0 !important;padding:0 !important;list-style:none !important}
+  .mv-faq .mv-li{position:relative !important;padding-right:16px !important;margin-bottom:6px !important;font-size:15px !important;color:var(--mv-muted) !important}
+  .mv-faq .mv-li::before{content:"" !important;position:absolute !important;right:0 !important;top:11px !important;width:6px !important;height:6px !important;border-radius:50% !important;background:var(--mv-accent) !important}
+  .mv-faq .mv-body a{color:var(--mv-primary) !important;font-weight:600 !important}
 
   /* בלוק סיום */
-  .mv-faq .mv-cta{margin-top:30px;text-align:center;background:var(--mv-dark);color:#fff;border-radius:24px;padding:34px 20px 38px}
-  .mv-faq .mv-cta h2{margin:0 0 8px;font-size:28px;font-weight:800;color:#fff}
-  .mv-faq .mv-cta p{margin:0 0 20px;font-size:15px;opacity:.9}
-  .mv-faq .mv-cta a{display:inline-block;background:var(--mv-accent);color:#fff;text-decoration:none;font-weight:700;
-    padding:12px 34px;border-radius:50px;transition:.2s}
-  .mv-faq .mv-cta a:hover{opacity:.85}
+  .mv-faq .mv-cta{margin-top:30px !important;text-align:center !important;background:var(--mv-dark) !important;color:#fff !important;border-radius:24px !important;padding:34px 20px 38px !important}
+  .mv-faq .mv-h2{margin:0 0 8px !important;font-size:28px !important;font-weight:800 !important;color:#fff !important}
+  .mv-faq .mv-cp{margin:0 0 20px !important;font-size:15px !important;opacity:.9 !important}
+  .mv-faq .mv-cta a{display:inline-block !important;background:var(--mv-accent) !important;color:#fff !important;text-decoration:none !important;font-weight:700 !important;padding:12px 34px !important;border-radius:50px !important;transition:.2s !important}
+  .mv-faq .mv-cta a:hover{opacity:.85 !important}
 
   @media(max-width:600px){
-    .mv-faq .mv-hero h1{font-size:28px}
-    .mv-faq .mv-num{flex-basis:42px;font-size:17px;padding-top:22px}
-    .mv-faq .mv-body{padding:16px}
-    .mv-faq .mv-body h3{font-size:16px}
-    .mv-faq .mv-cta h2{font-size:22px}
+    .mv-faq .mv-h1{font-size:28px !important}
+    .mv-faq .mv-num{flex-basis:42px !important;font-size:17px !important;padding-top:22px !important}
+    .mv-faq .mv-body{padding:16px !important}
+    .mv-faq .mv-h3{font-size:16px !important}
+    .mv-faq .mv-h2{font-size:22px !important}
   }
 </style>
 
 <div class="mv-hero">
   <span class="mv-badge">מרכז עזרה</span>
-  <h1>שאלות נפוצות</h1>
-  <p>כל מה שחשוב לדעת על ההזמנה, התשלום, השירות והביטולים</p>
+  <div class="mv-h1">שאלות נפוצות</div>
+  <div class="mv-hp">כל מה שחשוב לדעת על ההזמנה, התשלום, השירות והביטולים</div>
 </div>
 
 <!-- ===== להעתקה: כל שאלה היא בלוק mv-item. שנו את המספר ואת הטקסט ===== -->
 <div class="mv-item">
   <div class="mv-num">1</div>
   <div class="mv-body">
-    <h3>מי אנחנו ומה MOVME מציעה?</h3>
-    <p>MOVME היא חברה ישראלית המספקת שירותי הובלה ומעבר דירה. [להשלים תיאור קצר].</p>
+    <div class="mv-h3">מי אנחנו ומה MOVME מציעה?</div>
+    <div class="mv-p">MOVME היא חברה ישראלית המספקת שירותי הובלה ומעבר דירה. [להשלים תיאור קצר].</div>
   </div>
 </div>
 
 <div class="mv-item">
   <div class="mv-num">2</div>
   <div class="mv-body">
-    <h3>באילו אזורים אתם פועלים?</h3>
-    <p>אנחנו פועלים בכל רחבי הארץ. [להשלים אזורי שירות].</p>
+    <div class="mv-h3">באילו אזורים אתם פועלים?</div>
+    <div class="mv-p">אנחנו פועלים בכל רחבי הארץ. [להשלים אזורי שירות].</div>
   </div>
 </div>
 
 <div class="mv-item">
   <div class="mv-num">3</div>
   <div class="mv-body">
-    <h3>איך מזמינים שירות?</h3>
-    <p>אפשר להשאיר פרטים באתר או ליצור קשר בטלפון / וואטסאפ, ונחזור אליכם עם הצעת מחיר.</p>
+    <div class="mv-h3">איך מזמינים שירות?</div>
+    <div class="mv-p">אפשר להשאיר פרטים באתר או ליצור קשר בטלפון / וואטסאפ, ונחזור אליכם עם הצעת מחיר.</div>
   </div>
 </div>
 
 <div class="mv-item">
   <div class="mv-num">4</div>
   <div class="mv-body">
-    <h3>כמה זמן מראש צריך להזמין?</h3>
-    <p>מומלץ להזמין מספר שבועות מראש, במיוחד בעונות עמוסות. [להשלים].</p>
+    <div class="mv-h3">כמה זמן מראש צריך להזמין?</div>
+    <div class="mv-p">מומלץ להזמין מספר שבועות מראש, במיוחד בעונות עמוסות. [להשלים].</div>
   </div>
 </div>
 
 <div class="mv-item">
   <div class="mv-num">5</div>
   <div class="mv-body">
-    <h3>כמה עולה השירות ואילו אמצעי תשלום מקבלים?</h3>
-    <p>המחיר נקבע לפי היקף השירות, המרחק והקומות. אפשר לקבל הצעת מחיר ללא התחייבות.</p>
-    <ul>
-      <li>אמצעי תשלום: כרטיס אשראי, העברה בנקאית. [להשלים]</li>
-      <li>אפשרות לתשלומים: [להשלים]</li>
-    </ul>
+    <div class="mv-h3">כמה עולה השירות ואילו אמצעי תשלום מקבלים?</div>
+    <div class="mv-p">המחיר נקבע לפי היקף השירות, המרחק והקומות. אפשר לקבל הצעת מחיר ללא התחייבות.</div>
+    <div class="mv-ul">
+      <div class="mv-li">אמצעי תשלום: כרטיס אשראי, העברה בנקאית. [להשלים]</div>
+      <div class="mv-li">אפשרות לתשלומים: [להשלים]</div>
+    </div>
   </div>
 </div>
 
 <div class="mv-item">
   <div class="mv-num">6</div>
   <div class="mv-body">
-    <h3>ביטול או שינוי הזמנה</h3>
-    <p>אפשר לבטל או לשנות הזמנה בהתאם למדיניות הביטולים שלנו, ובכפוף לחוק הגנת הצרכן.</p>
-    <ul>
-      <li>ביטול עד [להשלים] ימים לפני המועד – [להשלים תנאים]</li>
-      <li>לשינוי מועד פנו אלינו בטלפון או בוואטסאפ</li>
-    </ul>
+    <div class="mv-h3">ביטול או שינוי הזמנה</div>
+    <div class="mv-p">אפשר לבטל או לשנות הזמנה בהתאם למדיניות הביטולים שלנו, ובכפוף לחוק הגנת הצרכן.</div>
+    <div class="mv-ul">
+      <div class="mv-li">ביטול עד [להשלים] ימים לפני המועד – [להשלים תנאים]</div>
+      <div class="mv-li">לשינוי מועד פנו אלינו בטלפון או בוואטסאפ</div>
+    </div>
   </div>
 </div>
 
 <div class="mv-item">
   <div class="mv-num">7</div>
   <div class="mv-body">
-    <h3>האם הציוד שלי מבוטח?</h3>
-    <p>[להשלים פרטי ביטוח ואחריות].</p>
+    <div class="mv-h3">האם הציוד שלי מבוטח?</div>
+    <div class="mv-p">[להשלים פרטי ביטוח ואחריות].</div>
   </div>
 </div>
 
 <div class="mv-item">
   <div class="mv-num">8</div>
   <div class="mv-body">
-    <h3>מה קורה אם משהו ניזוק?</h3>
-    <p>פנו אלינו בהקדם ונטפל בפנייה. [להשלים נוהל טיפול בנזקים].</p>
+    <div class="mv-h3">מה קורה אם משהו ניזוק?</div>
+    <div class="mv-p">פנו אלינו בהקדם ונטפל בפנייה. [להשלים נוהל טיפול בנזקים].</div>
   </div>
 </div>
 
 <div class="mv-item">
   <div class="mv-num">9</div>
   <div class="mv-body">
-    <h3>איך יוצרים קשר ומהן שעות הפעילות?</h3>
-    <p>[להשלים טלפון / וואטסאפ / מייל ושעות פעילות].</p>
+    <div class="mv-h3">איך יוצרים קשר ומהן שעות הפעילות?</div>
+    <div class="mv-p">[להשלים טלפון / וואטסאפ / מייל ושעות פעילות].</div>
   </div>
 </div>
 
 <div class="mv-cta">
-  <h2>לא מצאתם תשובה?</h2>
-  <p>אנחנו נשמח לעזור ולהשיב לשאלות. פנו אלינו עוד היום ונענה בהקדם!</p>
+  <div class="mv-h2">לא מצאתם תשובה?</div>
+  <div class="mv-cp">אנחנו נשמח לעזור ולהשיב לשאלות. פנו אלינו עוד היום ונענה בהקדם!</div>
   <a href="https://www.moveme.co.il/">צרו קשר</a>
 </div>
 </div>
