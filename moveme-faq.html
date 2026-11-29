@@ -1,139 +1,35 @@
-<!-- ===== MOVME – דף שאלות ותשובות (הדביקי בעורך HTML של הדף בקונימבו) ===== -->
-<div class="mv-faq" dir="rtl">
-<style>
-  @import url("https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap");
-  .mv-faq{/* צבעי MOVME (נדגמו מהלוגו) */
-    --mv-primary:#167983;/* טורקיז MOVME: כותרת ומספרים */
-    --mv-accent:#F59120;/* כתום MOVME: כפתור */
-    --mv-dark:#12272B;/* רקע בלוק ה"לא מצאתם תשובה" */
-    --mv-badge:#0E5760;/* רקע התגית בכותרת */
-    --mv-text:#1F2433;--mv-muted:#4A5160;--mv-border:#E6E9EF;max-width:990px !important;margin:0 auto !important;padding:20px 16px 50px !important;font-family:'Heebo','Assistant',Arial,sans-serif !important;color:var(--mv-text) !important;line-height:1.7 !important}
-  .mv-faq *{box-sizing:border-box !important;font-family:inherit !important}
-
-  /* כותרת עליונה */
-  .mv-faq .mv-hero{background:var(--mv-primary) !important;color:#fff !important;text-align:center !important;border-radius:24px !important;padding:34px 20px 38px !important;margin-bottom:26px !important}
-  .mv-faq .mv-badge{display:inline-block !important;background:var(--mv-badge) !important;color:#fff !important;font-size:13px !important;font-weight:700 !important;padding:6px 18px !important;border-radius:50px !important;margin-bottom:14px !important}
-  .mv-faq .mv-h1{margin:0 0 8px !important;font-size:38px !important;font-weight:800 !important;color:#fff !important;line-height:1.2 !important}
-  .mv-faq .mv-hp{margin:0 !important;font-size:15px !important;opacity:.92 !important}
-
-  /* כרטיס שאלה */
-  .mv-faq .mv-item{display:flex !important;flex-direction:row !important;background:#fff !important;border:1px solid var(--mv-border) !important;border-radius:18px !important;margin-bottom:14px !important;overflow:hidden !important;box-shadow:0 1px 4px rgba(0,0,0,.03) !important}
-  .mv-faq .mv-num{flex:0 0 54px !important;display:flex !important;align-items:flex-start !important;justify-content:center !important;padding-top:26px !important;background:var(--mv-primary) !important;color:#fff !important;font-size:20px !important;font-weight:800 !important}
-  .mv-faq .mv-body{flex:1 !important;padding:20px 22px !important}
-  .mv-faq .mv-h3{margin:0 0 6px !important;font-size:18px !important;font-weight:700 !important;color:var(--mv-text) !important}
-  .mv-faq .mv-p{margin:0 0 6px !important;font-size:15px !important;color:var(--mv-muted) !important}
-  .mv-faq .mv-p:last-child{margin-bottom:0 !important}
-  .mv-faq .mv-ul{margin:8px 0 0 !important;padding:0 !important;list-style:none !important}
-  .mv-faq .mv-li{position:relative !important;padding-right:16px !important;margin-bottom:6px !important;font-size:15px !important;color:var(--mv-muted) !important}
-  .mv-faq .mv-li::before{content:"" !important;position:absolute !important;right:0 !important;top:11px !important;width:6px !important;height:6px !important;border-radius:50% !important;background:var(--mv-accent) !important}
-  .mv-faq .mv-body a{color:var(--mv-primary) !important;font-weight:600 !important}
-
-  /* בלוק סיום */
-  .mv-faq .mv-cta{margin-top:30px !important;text-align:center !important;background:var(--mv-dark) !important;color:#fff !important;border-radius:24px !important;padding:34px 20px 38px !important}
-  .mv-faq .mv-h2{margin:0 0 8px !important;font-size:28px !important;font-weight:800 !important;color:#fff !important}
-  .mv-faq .mv-cp{margin:0 0 20px !important;font-size:15px !important;opacity:.9 !important}
-  .mv-faq .mv-cta a{display:inline-block !important;background:var(--mv-accent) !important;color:#fff !important;text-decoration:none !important;font-weight:700 !important;padding:12px 34px !important;border-radius:50px !important;transition:.2s !important}
-  .mv-faq .mv-cta a:hover{opacity:.85 !important}
-
-  @media(max-width:600px){
-    .mv-faq .mv-h1{font-size:28px !important}
-    .mv-faq .mv-num{flex-basis:42px !important;font-size:17px !important;padding-top:22px !important}
-    .mv-faq .mv-body{padding:16px !important}
-    .mv-faq .mv-h3{font-size:16px !important}
-    .mv-faq .mv-h2{font-size:22px !important}
-  }
-</style>
-
-<div class="mv-hero">
-  <span class="mv-badge">מרכז עזרה</span>
-  <div class="mv-h1">שאלות נפוצות</div>
-  <div class="mv-hp">כל מה שחשוב לדעת על ההזמנה, התשלום, השירות והביטולים</div>
-</div>
-
-<!-- ===== להעתקה: כל שאלה היא בלוק mv-item. שנו את המספר ואת הטקסט ===== -->
-<div class="mv-item">
-  <div class="mv-num">1</div>
-  <div class="mv-body">
-    <div class="mv-h3">מי אנחנו ומה MOVME מציעה?</div>
-    <div class="mv-p">MOVME היא חברה ישראלית המספקת שירותי הובלה ומעבר דירה. [להשלים תיאור קצר].</div>
-  </div>
-</div>
-
-<div class="mv-item">
-  <div class="mv-num">2</div>
-  <div class="mv-body">
-    <div class="mv-h3">באילו אזורים אתם פועלים?</div>
-    <div class="mv-p">אנחנו פועלים בכל רחבי הארץ. [להשלים אזורי שירות].</div>
-  </div>
-</div>
-
-<div class="mv-item">
-  <div class="mv-num">3</div>
-  <div class="mv-body">
-    <div class="mv-h3">איך מזמינים שירות?</div>
-    <div class="mv-p">אפשר להשאיר פרטים באתר או ליצור קשר בטלפון / וואטסאפ, ונחזור אליכם עם הצעת מחיר.</div>
-  </div>
-</div>
-
-<div class="mv-item">
-  <div class="mv-num">4</div>
-  <div class="mv-body">
-    <div class="mv-h3">כמה זמן מראש צריך להזמין?</div>
-    <div class="mv-p">מומלץ להזמין מספר שבועות מראש, במיוחד בעונות עמוסות. [להשלים].</div>
-  </div>
-</div>
-
-<div class="mv-item">
-  <div class="mv-num">5</div>
-  <div class="mv-body">
-    <div class="mv-h3">כמה עולה השירות ואילו אמצעי תשלום מקבלים?</div>
-    <div class="mv-p">המחיר נקבע לפי היקף השירות, המרחק והקומות. אפשר לקבל הצעת מחיר ללא התחייבות.</div>
-    <div class="mv-ul">
-      <div class="mv-li">אמצעי תשלום: כרטיס אשראי, העברה בנקאית. [להשלים]</div>
-      <div class="mv-li">אפשרות לתשלומים: [להשלים]</div>
-    </div>
-  </div>
-</div>
-
-<div class="mv-item">
-  <div class="mv-num">6</div>
-  <div class="mv-body">
-    <div class="mv-h3">ביטול או שינוי הזמנה</div>
-    <div class="mv-p">אפשר לבטל או לשנות הזמנה בהתאם למדיניות הביטולים שלנו, ובכפוף לחוק הגנת הצרכן.</div>
-    <div class="mv-ul">
-      <div class="mv-li">ביטול עד [להשלים] ימים לפני המועד – [להשלים תנאים]</div>
-      <div class="mv-li">לשינוי מועד פנו אלינו בטלפון או בוואטסאפ</div>
-    </div>
-  </div>
-</div>
-
-<div class="mv-item">
-  <div class="mv-num">7</div>
-  <div class="mv-body">
-    <div class="mv-h3">האם הציוד שלי מבוטח?</div>
-    <div class="mv-p">[להשלים פרטי ביטוח ואחריות].</div>
-  </div>
-</div>
-
-<div class="mv-item">
-  <div class="mv-num">8</div>
-  <div class="mv-body">
-    <div class="mv-h3">מה קורה אם משהו ניזוק?</div>
-    <div class="mv-p">פנו אלינו בהקדם ונטפל בפנייה. [להשלים נוהל טיפול בנזקים].</div>
-  </div>
-</div>
-
-<div class="mv-item">
-  <div class="mv-num">9</div>
-  <div class="mv-body">
-    <div class="mv-h3">איך יוצרים קשר ומהן שעות הפעילות?</div>
-    <div class="mv-p">[להשלים טלפון / וואטסאפ / מייל ושעות פעילות].</div>
-  </div>
-</div>
-
-<div class="mv-cta">
-  <div class="mv-h2">לא מצאתם תשובה?</div>
-  <div class="mv-cp">אנחנו נשמח לעזור ולהשיב לשאלות. פנו אלינו עוד היום ונענה בהקדם!</div>
-  <a href="https://www.moveme.co.il/">צרו קשר</a>
-</div>
+<div dir="rtl" style="max-width:990px;margin:0 auto;padding:20px 16px 50px;font-family:Heebo,Assistant,Arial,sans-serif;color:#1F2433;line-height:1.7;text-align:right;box-sizing:border-box;">
+<div style="background:#167983;color:#fff;text-align:center;border-radius:24px;padding:34px 20px 38px;margin-bottom:26px;"><span style="display:inline-block;background:#0E5760;color:#fff;font-size:13px;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:14px;font-family:Heebo,Assistant,Arial,sans-serif;">מרכז עזרה</span><div style="font-size:clamp(28px,5vw,38px);font-weight:800;color:#fff;line-height:1.2;margin:0 0 8px;font-family:Heebo,Assistant,Arial,sans-serif;">שאלות נפוצות</div><div style="font-size:15px;color:#fff;opacity:.92;margin:0;font-family:Heebo,Assistant,Arial,sans-serif;">כל מה שחשוב לדעת על ההזמנה, התשלום, השירות והביטולים</div></div>
+<div style="display:flex;flex-direction:row;background:#fff;border:1px solid #E6E9EF;border-radius:18px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);"><div style="flex:0 0 52px;width:52px;display:flex;align-items:flex-start;justify-content:center;padding-top:24px;background:#167983;color:#fff;font-size:19px;font-weight:800;font-family:Heebo,Assistant,Arial,sans-serif;">1</div><div style="flex:1;min-width:0;padding:18px 20px;"><div style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1F2433;font-family:Heebo,Assistant,Arial,sans-serif;">מי אנחנו ומה MOVME מציעה?</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;font-family:Heebo,Assistant,Arial,sans-serif;">MOVME היא חברה ישראלית המספקת שירותי הובלה ומעבר דירה. [להשלים תיאור קצר].</div>
+</div></div>
+<div style="display:flex;flex-direction:row;background:#fff;border:1px solid #E6E9EF;border-radius:18px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);"><div style="flex:0 0 52px;width:52px;display:flex;align-items:flex-start;justify-content:center;padding-top:24px;background:#167983;color:#fff;font-size:19px;font-weight:800;font-family:Heebo,Assistant,Arial,sans-serif;">2</div><div style="flex:1;min-width:0;padding:18px 20px;"><div style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1F2433;font-family:Heebo,Assistant,Arial,sans-serif;">באילו אזורים אתם פועלים?</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;font-family:Heebo,Assistant,Arial,sans-serif;">אנחנו פועלים בכל רחבי הארץ. [להשלים אזורי שירות].</div>
+</div></div>
+<div style="display:flex;flex-direction:row;background:#fff;border:1px solid #E6E9EF;border-radius:18px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);"><div style="flex:0 0 52px;width:52px;display:flex;align-items:flex-start;justify-content:center;padding-top:24px;background:#167983;color:#fff;font-size:19px;font-weight:800;font-family:Heebo,Assistant,Arial,sans-serif;">3</div><div style="flex:1;min-width:0;padding:18px 20px;"><div style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1F2433;font-family:Heebo,Assistant,Arial,sans-serif;">איך מזמינים שירות?</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;font-family:Heebo,Assistant,Arial,sans-serif;">אפשר להשאיר פרטים באתר או ליצור קשר בטלפון / וואטסאפ, ונחזור אליכם עם הצעת מחיר.</div>
+</div></div>
+<div style="display:flex;flex-direction:row;background:#fff;border:1px solid #E6E9EF;border-radius:18px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);"><div style="flex:0 0 52px;width:52px;display:flex;align-items:flex-start;justify-content:center;padding-top:24px;background:#167983;color:#fff;font-size:19px;font-weight:800;font-family:Heebo,Assistant,Arial,sans-serif;">4</div><div style="flex:1;min-width:0;padding:18px 20px;"><div style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1F2433;font-family:Heebo,Assistant,Arial,sans-serif;">כמה זמן מראש צריך להזמין?</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;font-family:Heebo,Assistant,Arial,sans-serif;">מומלץ להזמין מספר שבועות מראש, במיוחד בעונות עמוסות. [להשלים].</div>
+</div></div>
+<div style="display:flex;flex-direction:row;background:#fff;border:1px solid #E6E9EF;border-radius:18px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);"><div style="flex:0 0 52px;width:52px;display:flex;align-items:flex-start;justify-content:center;padding-top:24px;background:#167983;color:#fff;font-size:19px;font-weight:800;font-family:Heebo,Assistant,Arial,sans-serif;">5</div><div style="flex:1;min-width:0;padding:18px 20px;"><div style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1F2433;font-family:Heebo,Assistant,Arial,sans-serif;">כמה עולה השירות ואילו אמצעי תשלום מקבלים?</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;font-family:Heebo,Assistant,Arial,sans-serif;">המחיר נקבע לפי היקף השירות, המרחק והקומות. אפשר לקבל הצעת מחיר ללא התחייבות.</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;padding-right:16px;position:relative;font-family:Heebo,Assistant,Arial,sans-serif;"><span style="position:absolute;right:0;top:11px;width:6px;height:6px;border-radius:50%;background:#F59120;display:block;"></span>אמצעי תשלום: כרטיס אשראי, העברה בנקאית. [להשלים]</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;padding-right:16px;position:relative;font-family:Heebo,Assistant,Arial,sans-serif;"><span style="position:absolute;right:0;top:11px;width:6px;height:6px;border-radius:50%;background:#F59120;display:block;"></span>אפשרות לתשלומים: [להשלים]</div>
+</div></div>
+<div style="display:flex;flex-direction:row;background:#fff;border:1px solid #E6E9EF;border-radius:18px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);"><div style="flex:0 0 52px;width:52px;display:flex;align-items:flex-start;justify-content:center;padding-top:24px;background:#167983;color:#fff;font-size:19px;font-weight:800;font-family:Heebo,Assistant,Arial,sans-serif;">6</div><div style="flex:1;min-width:0;padding:18px 20px;"><div style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1F2433;font-family:Heebo,Assistant,Arial,sans-serif;">ביטול או שינוי הזמנה</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;font-family:Heebo,Assistant,Arial,sans-serif;">אפשר לבטל או לשנות הזמנה בהתאם למדיניות הביטולים שלנו, ובכפוף לחוק הגנת הצרכן.</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;padding-right:16px;position:relative;font-family:Heebo,Assistant,Arial,sans-serif;"><span style="position:absolute;right:0;top:11px;width:6px;height:6px;border-radius:50%;background:#F59120;display:block;"></span>ביטול עד [להשלים] ימים לפני המועד – [להשלים תנאים]</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;padding-right:16px;position:relative;font-family:Heebo,Assistant,Arial,sans-serif;"><span style="position:absolute;right:0;top:11px;width:6px;height:6px;border-radius:50%;background:#F59120;display:block;"></span>לשינוי מועד פנו אלינו בטלפון או בוואטסאפ</div>
+</div></div>
+<div style="display:flex;flex-direction:row;background:#fff;border:1px solid #E6E9EF;border-radius:18px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);"><div style="flex:0 0 52px;width:52px;display:flex;align-items:flex-start;justify-content:center;padding-top:24px;background:#167983;color:#fff;font-size:19px;font-weight:800;font-family:Heebo,Assistant,Arial,sans-serif;">7</div><div style="flex:1;min-width:0;padding:18px 20px;"><div style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1F2433;font-family:Heebo,Assistant,Arial,sans-serif;">האם הציוד שלי מבוטח?</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;font-family:Heebo,Assistant,Arial,sans-serif;">[להשלים פרטי ביטוח ואחריות].</div>
+</div></div>
+<div style="display:flex;flex-direction:row;background:#fff;border:1px solid #E6E9EF;border-radius:18px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);"><div style="flex:0 0 52px;width:52px;display:flex;align-items:flex-start;justify-content:center;padding-top:24px;background:#167983;color:#fff;font-size:19px;font-weight:800;font-family:Heebo,Assistant,Arial,sans-serif;">8</div><div style="flex:1;min-width:0;padding:18px 20px;"><div style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1F2433;font-family:Heebo,Assistant,Arial,sans-serif;">מה קורה אם משהו ניזוק?</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;font-family:Heebo,Assistant,Arial,sans-serif;">פנו אלינו בהקדם ונטפל בפנייה. [להשלים נוהל טיפול בנזקים].</div>
+</div></div>
+<div style="display:flex;flex-direction:row;background:#fff;border:1px solid #E6E9EF;border-radius:18px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);"><div style="flex:0 0 52px;width:52px;display:flex;align-items:flex-start;justify-content:center;padding-top:24px;background:#167983;color:#fff;font-size:19px;font-weight:800;font-family:Heebo,Assistant,Arial,sans-serif;">9</div><div style="flex:1;min-width:0;padding:18px 20px;"><div style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1F2433;font-family:Heebo,Assistant,Arial,sans-serif;">איך יוצרים קשר ומהן שעות הפעילות?</div>
+<div style="margin:0 0 6px;font-size:15px;color:#4A5160;font-family:Heebo,Assistant,Arial,sans-serif;">[להשלים טלפון / וואטסאפ / מייל ושעות פעילות].</div>
+</div></div>
+<div style="margin-top:30px;text-align:center;background:#12272B;color:#fff;border-radius:24px;padding:34px 20px 38px;"><div style="font-size:clamp(22px,4vw,28px);font-weight:800;color:#fff;margin:0 0 8px;font-family:Heebo,Assistant,Arial,sans-serif;">לא מצאתם תשובה?</div><div style="font-size:15px;color:#fff;opacity:.9;margin:0 0 20px;font-family:Heebo,Assistant,Arial,sans-serif;">אנחנו נשמח לעזור ולהשיב לשאלות. פנו אלינו עוד היום ונענה בהקדם!</div><a href="https://www.moveme.co.il/" style="display:inline-block;background:#F59120;color:#fff;text-decoration:none;font-weight:700;padding:12px 34px;border-radius:50px;font-family:Heebo,Assistant,Arial,sans-serif;">צרו קשר</a></div>
 </div>
