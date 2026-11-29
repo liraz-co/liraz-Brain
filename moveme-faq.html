@@ -1,0 +1,173 @@
+<!-- ===== MOVME – דף שאלות ותשובות (הדביקי בעורך HTML של הדף בקונימבו) ===== -->
+<div class="mv-faq" dir="rtl">
+<style>
+  .mv-faq{
+    /* ↓↓ צבעי המותג – להחליף בקודי ה-HEX האמיתיים של MOVME ↓↓ */
+    --mv-primary:#1B3A8C;      /* צבע ראשי */
+    --mv-accent:#F26B21;       /* צבע משני / הדגשה */
+    --mv-soft:#EEF2FB;         /* רקע בהיר */
+    --mv-text:#1F2433;
+    --mv-muted:#6B7285;
+    --mv-border:#DDE3F0;
+    max-width:900px;margin:0 auto;padding:40px 16px 60px;
+    font-family:'Heebo','Assistant',Arial,sans-serif;color:var(--mv-text);line-height:1.7;
+  }
+  .mv-faq *{box-sizing:border-box}
+  .mv-faq h1{font-size:34px;text-align:center;margin:0 0 8px;color:var(--mv-primary);font-weight:800}
+  .mv-faq .mv-sub{text-align:center;color:var(--mv-muted);margin:0 0 28px;font-size:17px}
+
+  .mv-faq .mv-search{display:block;width:100%;max-width:520px;margin:0 auto 22px;padding:13px 20px;
+    border:1.5px solid var(--mv-border);border-radius:50px;font-size:16px;font-family:inherit;outline:none;background:#fff}
+  .mv-faq .mv-search:focus{border-color:var(--mv-primary)}
+
+  .mv-faq .mv-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:30px}
+  .mv-faq .mv-tab{border:1.5px solid var(--mv-border);background:#fff;color:var(--mv-primary);
+    padding:9px 22px;border-radius:50px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s}
+  .mv-faq .mv-tab:hover{background:var(--mv-soft)}
+  .mv-faq .mv-tab.active{background:var(--mv-primary);border-color:var(--mv-primary);color:#fff}
+
+  .mv-faq .mv-item{background:#fff;border:1.5px solid var(--mv-border);border-radius:16px;margin-bottom:12px;overflow:hidden;transition:.2s}
+  .mv-faq .mv-item:hover{border-color:var(--mv-primary)}
+  .mv-faq .mv-item.open{border-color:var(--mv-primary);box-shadow:0 6px 20px rgba(27,58,140,.10)}
+  .mv-faq .mv-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;
+    background:none;border:0;padding:18px 22px;font-size:18px;font-weight:700;color:var(--mv-text);
+    text-align:right;cursor:pointer;font-family:inherit}
+  .mv-faq .mv-item.open .mv-q{color:var(--mv-primary)}
+  .mv-faq .mv-icon{flex:0 0 32px;height:32px;border-radius:50%;background:var(--mv-soft);position:relative;transition:.25s}
+  .mv-faq .mv-icon::before,.mv-faq .mv-icon::after{content:"";position:absolute;top:50%;left:50%;background:var(--mv-primary);
+    width:14px;height:2px;transform:translate(-50%,-50%);transition:.25s}
+  .mv-faq .mv-icon::after{transform:translate(-50%,-50%) rotate(90deg)}
+  .mv-faq .mv-item.open .mv-icon{background:var(--mv-accent)}
+  .mv-faq .mv-item.open .mv-icon::before,.mv-faq .mv-item.open .mv-icon::after{background:#fff}
+  .mv-faq .mv-item.open .mv-icon::after{transform:translate(-50%,-50%) rotate(0)}
+  .mv-faq .mv-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .mv-faq .mv-a-inner{padding:0 22px 20px;font-size:16px;color:var(--mv-muted)}
+  .mv-faq .mv-a-inner a{color:var(--mv-accent);font-weight:600}
+  .mv-faq .mv-empty{display:none;text-align:center;color:var(--mv-muted);padding:20px}
+
+  .mv-faq .mv-cta{margin-top:40px;text-align:center;background:var(--mv-primary);color:#fff;border-radius:20px;padding:30px 20px}
+  .mv-faq .mv-cta h2{margin:0 0 6px;font-size:24px;color:#fff}
+  .mv-faq .mv-cta p{margin:0 0 16px;opacity:.9}
+  .mv-faq .mv-cta a{display:inline-block;background:var(--mv-accent);color:#fff;text-decoration:none;font-weight:700;
+    padding:12px 32px;border-radius:50px;transition:.2s}
+  .mv-faq .mv-cta a:hover{opacity:.88}
+
+  @media(max-width:600px){
+    .mv-faq h1{font-size:26px}
+    .mv-faq .mv-q{font-size:16px;padding:15px 16px}
+    .mv-faq .mv-a-inner{padding:0 16px 16px}
+  }
+</style>
+
+<h1>שאלות ותשובות</h1>
+<p class="mv-sub">כל מה שרציתם לדעת על MOVME – במקום אחד</p>
+
+<input class="mv-search" type="search" placeholder="חיפוש שאלה…" aria-label="חיפוש">
+
+<div class="mv-tabs">
+  <button class="mv-tab active" data-cat="all">הכל</button>
+  <button class="mv-tab" data-cat="general">כללי</button>
+  <button class="mv-tab" data-cat="order">הזמנה ותהליך</button>
+  <button class="mv-tab" data-cat="price">מחירים ותשלום</button>
+  <button class="mv-tab" data-cat="service">שירות ואחריות</button>
+</div>
+
+<div class="mv-list">
+
+  <!-- ===== להעתקה: כל שאלה היא בלוק mv-item. שנו data-cat לפי הקטגוריה ===== -->
+  <div class="mv-item" data-cat="general">
+    <button class="mv-q">מי אתם ומה MOVME מציעה? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">MOVME היא חברה ישראלית המספקת שירותי הובלה ומעבר דירה. [להשלים תיאור קצר של החברה והשירותים].</div></div>
+  </div>
+
+  <div class="mv-item" data-cat="general">
+    <button class="mv-q">באילו אזורים אתם פועלים? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">אנחנו פועלים בכל רחבי הארץ. [להשלים אזורי שירות].</div></div>
+  </div>
+
+  <div class="mv-item" data-cat="order">
+    <button class="mv-q">איך מזמינים שירות? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">אפשר להשאיר פרטים באתר או ליצור קשר טלפוני, ונחזור אליכם עם הצעת מחיר. [להשלים שלבי הזמנה].</div></div>
+  </div>
+
+  <div class="mv-item" data-cat="order">
+    <button class="mv-q">כמה זמן מראש צריך להזמין? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">מומלץ להזמין מספר שבועות מראש, במיוחד בעונות עמוסות. [להשלים].</div></div>
+  </div>
+
+  <div class="mv-item" data-cat="order">
+    <button class="mv-q">האם אפשר לשנות או לבטל הזמנה? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">כן, בהתאם למדיניות הביטולים שלנו. [להשלים תנאים ומועדים].</div></div>
+  </div>
+
+  <div class="mv-item" data-cat="price">
+    <button class="mv-q">כמה עולה השירות? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">המחיר נקבע לפי היקף השירות, המרחק והקומות. קבלו הצעת מחיר ללא התחייבות. [להשלים].</div></div>
+  </div>
+
+  <div class="mv-item" data-cat="price">
+    <button class="mv-q">אילו אמצעי תשלום מקבלים? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">כרטיס אשראי, העברה בנקאית ועוד. [להשלים, כולל אפשרות תשלומים].</div></div>
+  </div>
+
+  <div class="mv-item" data-cat="service">
+    <button class="mv-q">האם הציוד שלי מבוטח בזמן ההובלה? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">[להשלים פרטי ביטוח ואחריות].</div></div>
+  </div>
+
+  <div class="mv-item" data-cat="service">
+    <button class="mv-q">מה קורה אם משהו ניזוק? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">פנו אלינו בהקדם ונטפל בפנייה. [להשלים נוהל טיפול בנזקים].</div></div>
+  </div>
+
+  <div class="mv-item" data-cat="service">
+    <button class="mv-q">איך יוצרים קשר עם שירות הלקוחות? <span class="mv-icon"></span></button>
+    <div class="mv-a"><div class="mv-a-inner">[להשלים טלפון / וואטסאפ / מייל ושעות פעילות].</div></div>
+  </div>
+
+</div>
+<div class="mv-empty">לא נמצאו שאלות מתאימות. נסו מילה אחרת או <a href="https://www.moveme.co.il/">צרו קשר</a>.</div>
+
+<div class="mv-cta">
+  <h2>לא מצאתם תשובה?</h2>
+  <p>נשמח לעזור – דברו איתנו</p>
+  <a href="https://www.moveme.co.il/">צור קשר</a>
+</div>
+
+<script>
+(function(){
+  var root=document.querySelector('.mv-faq');
+  var items=[].slice.call(root.querySelectorAll('.mv-item'));
+  var tabs=[].slice.call(root.querySelectorAll('.mv-tab'));
+  var search=root.querySelector('.mv-search');
+  var empty=root.querySelector('.mv-empty');
+  var cat='all';
+
+  items.forEach(function(it){
+    var btn=it.querySelector('.mv-q'),a=it.querySelector('.mv-a');
+    btn.addEventListener('click',function(){
+      var open=it.classList.contains('open');
+      items.forEach(function(o){o.classList.remove('open');o.querySelector('.mv-a').style.maxHeight=0;});
+      if(!open){it.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';}
+    });
+  });
+
+  function filter(){
+    var q=search.value.trim().toLowerCase(),n=0;
+    items.forEach(function(it){
+      var ok=(cat==='all'||it.dataset.cat===cat)&&(!q||it.textContent.toLowerCase().indexOf(q)>-1);
+      it.style.display=ok?'':'none';
+      if(ok)n++;
+    });
+    empty.style.display=n?'none':'block';
+  }
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){x.classList.remove('active')});
+      t.classList.add('active');cat=t.dataset.cat;filter();
+    });
+  });
+  search.addEventListener('input',filter);
+})();
+</script>
+</div>
