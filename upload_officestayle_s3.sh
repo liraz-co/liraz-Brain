@@ -1,3 +1,3 @@
 #!/bin/bash
-# usage: BUCKET=my-bucket ./upload_officestayle_s3.sh   (needs valid AWS creds)
-aws s3 cp officestayle/ "s3://${BUCKET:?set BUCKET}/officestayle/" --recursive --content-type image/jpeg
+# Uploads upload/*.jpg to s3://konimbo-stores/officestayle /  (note: folder name has a trailing space, as in the client's example URL)
+aws s3 cp upload/ "s3://konimbo-stores/officestayle /" --recursive --region eu-west-1 --content-type image/jpeg
