@@ -1,20 +1,44 @@
-<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
-*{box-sizing:border-box;margin:0}
-body{width:1080px;height:1080px;font-family:"Heebo","Arial",sans-serif;background:linear-gradient(160deg,#4f46e5,#7c3aed 60%,#db2777);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:70px;position:relative;overflow:hidden}
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>html{width:1080px;height:1080px;overflow:hidden}
+*{box-sizing:border-box;margin:0}html{direction:ltr}body{direction:rtl}
+body{width:1080px;height:1080px;clip-path:inset(0);font-family:Heebo,Arial,sans-serif;background:linear-gradient(160deg,#4f46e5,#7c3aed 60%,#db2777);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;position:relative;overflow:hidden}
 .b{position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
-h1{font-size:92px;font-weight:800;text-align:center;line-height:1.1}
-p.s{font-size:44px;opacity:.9;margin-top:22px;text-align:center}
-.row{display:flex;gap:60px}
-.c{width:270px;text-align:center}
-.av{width:230px;height:230px;border-radius:50%;background:#fff;margin:0 auto 26px;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(0,0,0,.25)}
-.av svg{width:130px;height:130px}
-.c div.t{font-size:38px;font-weight:700}
+.logo{position:absolute;top:50px;right:60px;background:#fff;color:#4f46e5;font-weight:800;font-size:44px;padding:10px 30px;border-radius:18px}
+h1{font-size:88px;font-weight:800;text-align:center;line-height:1.1}
+p.s{font-size:42px;opacity:.92;margin-top:20px;text-align:center}
+.row{display:flex;gap:50px}
+.c{width:290px;text-align:center}
+.av{width:270px;height:270px;border-radius:50%;background:#fff;margin:0 auto;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.25)}
 </style></head><body>
 <div class="b" style="width:500px;height:500px;top:-160px;left:-160px"></div>
 <div class="b" style="width:400px;height:400px;bottom:-120px;right:-100px"></div>
-<div><h1>הכירו את צוות ההקמה</h1><p class="s">מלוות אתכם צעד אחר צעד עד לעלייה לאוויר</p></div>
-<div class="row">
-<div class="c"><div class="av"><svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></div><div class="t">ליווי אישי</div></div>
-<div class="c"><div class="av"><svg viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div><div class="t">בניית האתר</div></div>
-<div class="c"><div class="av"><svg viewBox="0 0 24 24" fill="none" stroke="#db2777" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><div class="t">העלאת מוצרים</div></div>
-</div></body></html>
+<div class="logo" id="logo">קונימבו</div>
+<div style="margin-top:60px"><h1>הכירו את צוות ההקמה</h1><p class="s">מלוות אתכם צעד אחר צעד עד לעלייה לאוויר</p></div>
+<div class="row"><div class="c"><div class="av"><svg viewBox="0 0 128 150" width="190" height="220">
+<path d="M30 58c-6 30-4 55 6 70h56c10-15 12-40 6-70z" fill="#5b3a29"/>
+<path d="M18 150c0-30 20-44 46-44s46 14 46 44z" fill="#4f46e5"/>
+<rect x="55" y="88" width="18" height="22" rx="8" fill="#f2c7a5"/>
+<circle cx="64" cy="62" r="32" fill="#f2c7a5"/>
+<path d="M32 60c0-26 14-38 32-38s32 12 32 38c-6-12-18-18-32-18s-26 6-32 18z" fill="#5b3a29"/>
+<circle cx="53" cy="64" r="3.2" fill="#2d2a3e"/><circle cx="75" cy="64" r="3.2" fill="#2d2a3e"/>
+<path d="M54 77q10 9 20 0" stroke="#2d2a3e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="45" cy="73" r="5" fill="#f9a8b8" opacity=".55"/><circle cx="83" cy="73" r="5" fill="#f9a8b8" opacity=".55"/>
+</svg></div></div><div class="c"><div class="av"><svg viewBox="0 0 128 150" width="190" height="220">
+<circle cx="64" cy="14" r="15" fill="#e8b04a"/>
+<path d="M18 150c0-30 20-44 46-44s46 14 46 44z" fill="#db2777"/>
+<rect x="55" y="88" width="18" height="22" rx="8" fill="#f7d6bd"/>
+<circle cx="64" cy="62" r="32" fill="#f7d6bd"/>
+<path d="M32 60c0-26 14-38 32-38s32 12 32 38c-6-12-18-18-32-18s-26 6-32 18z" fill="#e8b04a"/>
+<circle cx="53" cy="64" r="3.2" fill="#2d2a3e"/><circle cx="75" cy="64" r="3.2" fill="#2d2a3e"/>
+<path d="M54 77q10 9 20 0" stroke="#2d2a3e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="45" cy="73" r="5" fill="#f9a8b8" opacity=".55"/><circle cx="83" cy="73" r="5" fill="#f9a8b8" opacity=".55"/>
+</svg></div></div><div class="c"><div class="av"><svg viewBox="0 0 128 150" width="190" height="220">
+
+<path d="M18 150c0-30 20-44 46-44s46 14 46 44z" fill="#0ea5a4"/>
+<rect x="55" y="88" width="18" height="22" rx="8" fill="#c98f6b"/>
+<circle cx="64" cy="62" r="32" fill="#c98f6b"/>
+<path d="M34 56c0-26 12-36 30-36s30 10 30 36c-8-10-16-14-30-14s-22 4-30 14z" fill="#2b2230"/>
+<circle cx="53" cy="64" r="3.2" fill="#2d2a3e"/><circle cx="75" cy="64" r="3.2" fill="#2d2a3e"/>
+<path d="M54 77q10 9 20 0" stroke="#2d2a3e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="45" cy="73" r="5" fill="#f9a8b8" opacity=".55"/><circle cx="83" cy="73" r="5" fill="#f9a8b8" opacity=".55"/>
+</svg></div></div></div>
+</body></html>
