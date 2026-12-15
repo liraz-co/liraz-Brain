@@ -100,10 +100,10 @@ BANNERS = [  # right -> left in RTL: article 1 is the right-hand banner
 
 def banner_card(base, b, width="31%"):
     image, title, text, key, alt = b
-    return (f'<div style="flex:1 1 300px;max-width:100%;box-sizing:border-box;padding:0 10px 22px;text-align:right;">'
-            f'<a href="{URL[key]}" style="display:block;text-decoration:none;color:{INK};background:#fff;border:1px solid {LINE};border-radius:18px;overflow:hidden;">'
-            f'<img src="{img(base, image)}" alt="{alt}" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;">'
-            f'<div style="padding:20px 22px 24px;">'
+    return (f'<div style="flex:1 1 300px;max-width:100%;box-sizing:border-box;padding:0 10px 22px;text-align:right;display:flex;">'
+            f'<a href="{URL[key]}" style="display:flex;flex-direction:column;width:100%;text-decoration:none;color:{INK};background:#fff;border:1px solid {LINE};border-radius:18px;overflow:hidden;">'
+            f'<img src="{img(base, image)}" alt="{alt}" style="display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;">'
+            f'<div style="padding:20px 22px 24px;flex:1;">'
             f'<div style="font-family:{F};font-size:21px;line-height:1.35;color:{INK};margin:0 0 10px;"><b>{title}</b></div>'
             f'<div style="font-family:{F};font-size:15px;line-height:1.7;color:#5b4e44;margin:0 0 18px;">{text}</div>'
             f'{btn("לקריאת הכתבה")}</div></a></div>')
